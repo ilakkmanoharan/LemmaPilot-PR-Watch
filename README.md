@@ -42,3 +42,11 @@ This is an initial register, not a claim that every historical source or submiss
 - Current status of nine priority upstream PRs refreshed individually. Exact historical verification scope remains as documented in the public evidence.
 - Search results depend on account access and indexing; inaccessible or unindexed records and venues are still coverage gaps. The inventory includes older account-authored software PRs for completeness; research actions must remain topic- and permission-specific.
 - Next: check each open PR's exact head, CI/Lean scope, review thread, eligibility and merge policy, and reconcile all publication receipts. Reviewers and upstream maintainers control external merges.
+
+## PR Watch Police Automation — implementation plan
+
+- [Technical specification and workflow flowchart](police/SPECIFICATION.md)
+- [Historical incident review and corrective actions](police/INCIDENT_REVIEW.md)
+- [Maintainer / owner communication playbook](police/MAINTAINER_PLAYBOOK.md)
+
+The implementation extends the existing single official-submission worker, independent daily reconciliation, publication pipeline and append-only backup. These are planning documents, not a new deployed standalone service.
