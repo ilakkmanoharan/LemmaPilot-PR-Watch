@@ -90,7 +90,6 @@ github:ilakkmanoharan/ilak-conjectures#6	pr	public	P1	inspect_draft_readiness	hi
 github:ilakkmanoharan/ilak-conjectures#62	pr	public	P1	inspect_draft_readiness	historical_draft
 github:ilakkmanoharan/ilak-conjectures#7	pr	public	P1	inspect_draft_readiness	historical_draft
 github:ilakkmanoharan/ilak-conjectures#8	pr	public	P1	inspect_draft_readiness	historical_draft
-github:ilakkmanoharan/ilak-conjectures#83	pr	public	P1	inspect_draft_readiness	historical_draft
 github:ilakkmanoharan/ilak-conjectures#9	pr	public	P1	inspect_draft_readiness	historical_draft
 github:ilakkmanoharan/lemmalib#20	pr	public	P1	inspect_draft_readiness	historical_draft
 github:ilakkmanoharan/lemmalib#23	pr	public	P1	inspect_draft_readiness	historical_draft
@@ -217,7 +216,6 @@ github:lefttosolve2/open-math-agents#273896	pr	public	P1	inspect_draft_readiness
 github:lefttosolve2/open-math-agents#273950	pr	public	P1	inspect_reason_and_successor	historical_closed_unmerged
 github:lefttosolve2/open-math-agents#289820	pr	public	P1	inspect_draft_readiness	draft_gates_unknown
 github:lefttosolve2/open-math-agents#309693	pr	public	P1	inspect_reason_and_successor	historical_closed_unmerged
-github:lefttosolve2/open-math-agents#400903	pr	public	P1	track_upstream_decision	accepted_not_merged
 github:matplotlib/matplotlib#30676	pr	public	P1	inspect_reason_and_successor	historical_closed_unmerged
 github:matplotlib/matplotlib#30683	pr	public	P1	inspect_reason_and_successor	historical_closed_unmerged
 github:matplotlib/matplotlib#30707	pr	public	P1	inspect_reason_and_successor	historical_closed_unmerged
@@ -225,8 +223,8 @@ github:matplotlib/matplotlib#30726	pr	public	P1	inspect_reason_and_successor	his
 github:matplotlib/matplotlib#30768	pr	public	P1	inspect_reason_and_successor	historical_closed_unmerged
 github:taucetiproject/taucetiroadmap#6534	pr	public	P1	inspect_reason_and_successor	historical_closed_unmerged
 github:taucetiproject/taucetiroadmap#6543	pr	public	P1	inspect_reason_and_successor	historical_closed_unmerged
-proof:UPSAM-C4.1	proof	public	P1	verify_exact_source_and_current_checker	missing_or_stale_exact_verdict
-proof:UPSAM-C7	proof	public	P1	verify_exact_source_and_current_checker	missing_or_stale_exact_verdict
+proof:upsam-c4.1	proof	public	P1	verify_exact_source_and_current_checker	missing_or_stale_exact_verdict
+proof:upsam-c7	proof	public	P1	verify_exact_source_and_current_checker	missing_or_stale_exact_verdict
 proof:ym-h2:orthogonal-fourier	proof	public	P1	track_attribution_no_duplicate	occupied_target
 proof:ym-h2:single-field-spectral-band	proof	public	P1	track_attribution_no_duplicate	occupied_target
 github:ccchallenge-org/ccchallenge#15	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
@@ -254,6 +252,7 @@ github:ilakkmanoharan/apparel-online-store#17	pr	public	P2	verify_historical_mer
 github:ilakkmanoharan/apparel-online-store#18	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
 github:ilakkmanoharan/bookrecommender#1	pr	public	P2	verify_historical_merge_and_credit	historical_metadata_only
 github:ilakkmanoharan/casmi26-structure-prediction#1	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
+github:ilakkmanoharan/collatz-finite-odd-window#2	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
 github:ilakkmanoharan/connectedcitiesapp#1	pr	public	P2	verify_historical_merge_and_credit	historical_metadata_only
 github:ilakkmanoharan/connectedcitiesappv2factorypattern#1	pr	public	P2	verify_historical_merge_and_credit	historical_metadata_only
 github:ilakkmanoharan/cslib-frontier#18	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
@@ -344,6 +343,7 @@ github:ilakkmanoharan/ilak-conjectures#79	pr	public	P2	inspect_exact_head_ci_rev
 github:ilakkmanoharan/ilak-conjectures#80	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
 github:ilakkmanoharan/ilak-conjectures#81	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
 github:ilakkmanoharan/ilak-conjectures#82	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
+github:ilakkmanoharan/ilak-conjectures#83	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
 github:ilakkmanoharan/ilak-conjectures#84	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
 github:ilakkmanoharan/ilak-conjectures#85	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
 github:ilakkmanoharan/ilak-conjectures#86	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
@@ -353,6 +353,7 @@ github:ilakkmanoharan/ilak-conjectures#89	pr	public	P2	inspect_exact_head_ci_rev
 github:ilakkmanoharan/ilak-conjectures#94	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
 github:ilakkmanoharan/ilak-conjectures#95	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
 github:ilakkmanoharan/ilak-conjectures#96	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
+github:ilakkmanoharan/ilak-conjectures#97	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
 github:ilakkmanoharan/ilakk-manoharan#1	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
 github:ilakkmanoharan/ilakk-manoharan#2	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
 github:ilakkmanoharan/ilakk-manoharan#3	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
@@ -361,6 +362,7 @@ github:ilakkmanoharan/ilakk-manoharan#5	pr	public	P2	verify_historical_merge_and
 github:ilakkmanoharan/launch-sequence#1	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
 github:ilakkmanoharan/lemmalib#1	pr	public	P2	verify_historical_merge_and_credit	historical_metadata_only
 github:ilakkmanoharan/lemmalib#10	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
+github:ilakkmanoharan/lemmalib#100	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
 github:ilakkmanoharan/lemmalib#11	pr	public	P2	verify_historical_merge_and_credit	historical_metadata_only
 github:ilakkmanoharan/lemmalib#12	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
 github:ilakkmanoharan/lemmalib#13	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
@@ -484,6 +486,7 @@ github:ilakkmanoharan/lemmapilot-evidence#66	pr	public	P2	inspect_exact_head_ci_
 github:ilakkmanoharan/lemmapilot-evidence#71	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
 github:ilakkmanoharan/lemmapilot-evidence#72	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
 github:ilakkmanoharan/lemmapilot-evidence#73	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
+github:ilakkmanoharan/lemmapilot-evidence#74	pr	public	P2	inspect_exact_head_ci_review	individual_checks_incomplete
 github:ilakkmanoharan/lemmapilot-evidence#8	pr	public	P2	verify_historical_merge_and_credit	historical_metadata_only
 github:ilakkmanoharan/mathlib4#23	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
 github:ilakkmanoharan/mathlib4#24	pr	public	P2	inspect_exact_head_ci_review	historical_metadata_only
@@ -1039,3 +1042,4 @@ github:lefttosolve2/open-math-agents#346821	pr	public	P3	reconcile_credit_and_pr
 github:lefttosolve2/open-math-agents#368505	pr	public	P3	reconcile_credit_and_preserve	confirmed_merge
 github:lefttosolve2/open-math-agents#369410	pr	public	P3	reconcile_credit_and_preserve	confirmed_merge
 github:lefttosolve2/open-math-agents#399266	pr	public	P3	reconcile_credit_and_preserve	confirmed_merge
+github:lefttosolve2/open-math-agents#400903	pr	public	P3	reconcile_credit_and_preserve	confirmed_merge

@@ -85,15 +85,15 @@
     "visibility": "public",
     "public_safe": true,
     "head": "614d765271277981f09f8a2b95be87bedb76a373",
-    "state": "open",
+    "state": "merged",
     "draft": false,
-    "merged_at": null,
-    "merge_receipt": null,
-    "registered_disposition": false,
+    "merged_at": "2026-12-29T11:59:16Z",
+    "merge_receipt": "https://github.com/lefttosolve2/open-math-agents/pull/400903",
+    "registered_disposition": true,
     "official_checker_accepted": true,
     "ci": null,
     "owner_controlled": false,
-    "observed_utc": "2026-12-29T07:34:40Z"
+    "observed_utc": "2026-12-29T12:59:00Z"
   },
   {
     "key": "github:lefttosolve2/open-math-agents#274551",
@@ -341,7 +341,7 @@
     "credit_receipt": "https://github.com/lefttosolve2/open-math-agents/pull/336178#issuecomment-8178107018"
   },
   {
-    "key": "proof:UPSAM-C7",
+    "key": "proof:upsam-c7",
     "kind": "proof",
     "visibility": "public",
     "public_safe": true,
@@ -371,7 +371,7 @@
     "next_action": "Exact registered external statement, mathlib novelty and current official checker not established; inspect eligibility, do not blindly file."
   },
   {
-    "key": "proof:UPSAM-C4.1",
+    "key": "proof:upsam-c4.1",
     "kind": "proof",
     "visibility": "public",
     "public_safe": true,
@@ -732,5 +732,65 @@
     "author": "Alex-Bouchet",
     "verification_scope": "Proposed reduction of #333550 H1, explicitly credits earlier one-field work; H2 not independently registered; check skipped. Do not duplicate or claim acceptance.",
     "receipt": "https://github.com/lefttosolve2/open-math-agents/pull/402841"
+  },
+  {
+    "key": "github:ilakkmanoharan/ilak-conjectures#97",
+    "kind": "pr",
+    "visibility": "public",
+    "public_safe": true,
+    "head": "fa3bf297e613cc2feb8ca174fdba97392ef8f9b8",
+    "state": "open",
+    "draft": false,
+    "owner_controlled": true,
+    "ci": null,
+    "observed_utc": "2026-12-29T12:59:00Z"
+  },
+  {
+    "key": "github:ilakkmanoharan/lemmalib#100",
+    "kind": "pr",
+    "visibility": "public",
+    "public_safe": true,
+    "head": "a470a72ab83c5b3ac8c89e0054896f828d85a8f2",
+    "state": "open",
+    "draft": false,
+    "owner_controlled": true,
+    "ci": null,
+    "observed_utc": "2026-12-29T12:59:00Z"
+  },
+  {
+    "key": "github:ilakkmanoharan/lemmapilot-evidence#74",
+    "kind": "pr",
+    "visibility": "public",
+    "public_safe": true,
+    "head": "5a03be32c65a8c73b92d3d631b08a829bad7e613",
+    "state": "open",
+    "draft": false,
+    "owner_controlled": true,
+    "ci": null,
+    "observed_utc": "2026-12-29T12:59:00Z"
+  },
+  {
+    "key": "github:ilakkmanoharan/collatz-finite-odd-window#2",
+    "kind": "pr",
+    "visibility": "public",
+    "public_safe": true,
+    "head": "22bc8ba88d81fef5356ca0c339e395b57177cce6",
+    "state": "open",
+    "draft": false,
+    "owner_controlled": true,
+    "ci": null,
+    "observed_utc": "2026-12-29T12:59:00Z"
+  },
+  {
+    "key": "github:ilakkmanoharan/ilak-conjectures#83",
+    "kind": "pr",
+    "visibility": "public",
+    "public_safe": true,
+    "head": "85b8c08fc3931ded4a7fb5e8d8e51827eb5a0253",
+    "state": "open",
+    "draft": false,
+    "owner_controlled": true,
+    "ci": null,
+    "observed_utc": "2026-12-29T12:59:00Z"
   }
 ]
