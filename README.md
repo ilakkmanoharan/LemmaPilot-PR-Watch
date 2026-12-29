@@ -32,3 +32,13 @@ Every item must have a stable repository/PR number or venue identifier, authorsh
 Maintainers control upstream merge decisions. The watch follows up constructively, verifies checks, corrects eligible errors and reports unresolved blockers; it must not bypass review, duplicate submissions, or promise third-party approval.
 
 This is an initial register, not a claim that every historical source or submission has already been examined. Coverage gaps must remain visible until reconciled.
+
+## Initial inventory — December 28, 2026 CST
+
+- **1,251** unique account-authored GitHub PR records discovered across **56** repositories (all states and historical dates; date shards under the GitHub search cap). All 381 PR-bearing rows parsed from the historical public catalogue matched a discovered PR; this is a metadata reconciliation, not fresh exact-head proof checking.
+- **760** public PR records across 39 repositories: 465 open non-drafts, 177 open drafts, 70 merged, 48 closed without a merge.
+- **491** private PR records across 17 repositories: tracked in a separate private ledger, not linked or mirrored here. Combined state counts: 782 open non-drafts, 282 open drafts, 135 merged, 52 closed without a merge.
+- **244** distinct venue identifiers compiled from existing public records: 109 SciLayer, 98 Zenodo, 37 alphaXiv. These are indexed links, not 244 independently confirmed publications or submissions. See [venue link register](VENUE_LINKS.tsv).
+- Current status of nine priority upstream PRs refreshed individually. Exact historical verification scope remains as documented in the public evidence.
+- Search results depend on account access and indexing; inaccessible or unindexed records and venues are still coverage gaps. The inventory includes older account-authored software PRs for completeness; research actions must remain topic- and permission-specific.
+- Next: check each open PR's exact head, CI/Lean scope, review thread, eligibility and merge policy, and reconcile all publication receipts. Reviewers and upstream maintainers control external merges.
