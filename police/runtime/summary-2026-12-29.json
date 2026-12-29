@@ -1,0 +1,22 @@
+{
+  "inventory_count": 1012,
+  "inventory_by_state": {
+    "pr:open": 473,
+    "pr:merged": 70,
+    "pr:closed-unmerged": 48,
+    "pr:draft": 177,
+    "venue:indexed-unverified": 244
+  },
+  "visibility_counts": {
+    "public": 1012
+  },
+  "observations_count": 24,
+  "unobserved_inventory": 997,
+  "coverage": "PARTIAL",
+  "queue_counts": {
+    "P0": 1,
+    "P1": 229,
+    "P2": 785,
+    "P3": 6
+  }
+}

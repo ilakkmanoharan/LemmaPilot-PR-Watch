@@ -50,3 +50,13 @@ This is an initial register, not a claim that every historical source or submiss
 - [Maintainer / owner communication playbook](police/MAINTAINER_PLAYBOOK.md)
 
 The implementation extends the existing single official-submission worker, independent daily reconciliation, publication pipeline and append-only backup. These are planning documents, not a new deployed standalone service.
+
+## Operational Police runtime (29 Dec 2026)
+
+- [Runtime and worker integration](police/RUNTIME.md)
+- [Current audit status](police/STATUS-2026-12-29.md)
+- [Prioritized public queue](police/runtime/queue-2026-12-29.tsv) and [coverage summary](police/runtime/summary-2026-12-29.json)
+- [Fail-closed policy engine](police/engine.py) and [25 tests](police/tests/test_engine.py)
+- [Append-only observation history](police/runtime/events-2026-12-29.jsonl)
+
+The latest discovered inventory is 1,271 authored PRs (768 public, 503 private) plus 244 indexed venue links. Historical baseline above remains intact. The audited records are not a certification of full eligibility or all historical proof deliveries. Current live worker uses authenticated tools; this local policy engine does not perform network submissions or merges.
