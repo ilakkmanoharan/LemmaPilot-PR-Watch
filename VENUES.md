@@ -19,3 +19,6 @@ Initial snapshot Dec 28, 2026 CST. See [machine-readable public link register](V
 
 ## Reconciliation tasks
 Refresh statuses across each venue, identify owner action requirements, keep exact source versions and authorship disclosure, respond to substantive reviewer feedback, update existing records where appropriate, and flag publication gaps instead of claiming automatic acceptance. Check permission and venue AI rules before submissions. Private papers and unreleased submissions remain private.
+
+## Expanded two-level publication routing (Dec 29, 2026)
+See [complete venue routing registry](research/workflow/VENUE_ROUTING.md) and [component/parent batch protocol](research/workflow/BATCH_PROTOCOL.md). These are eligibility candidates, not confirmed receipts. Maintain separate per-component and parent paper/PR keys, official receipts and status; preserve historical counts and links.
