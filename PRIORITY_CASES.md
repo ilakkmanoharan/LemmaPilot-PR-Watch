@@ -80,3 +80,10 @@ The earlier private verification records support earlier independent work on the
 
 The publication date of this index is not the original verification date. Historical run IDs, original commit and blob SHAs, selected archived verdicts, source snapshots, and official PR timestamps should be evaluated together in any attribution review.
 
+
+
+## Priority discussion reconciliation (initial live check)
+
+- [#274551 rejection comment](https://github.com/lefttosolve2/open-math-agents/pull/274551#issuecomment-8036503227) remains the last discussion entry (checker-reported `sorryAx`). No new human reply; owner authorized closure, but upstream permissions prevented closure at prior attempts. No duplicate submission and no redundant bot reply. Monitor the pin repair and actual adoption; preserve source and exact recheck evidence.
+- [#289820 audit comment](https://github.com/lefttosolve2/open-math-agents/pull/289820#issuecomment-7900476087) is the owner's existing successful candidate backport audit. No newer reviewer response was returned; candidate backport verification is distinct from adoption of official pin.
+- #305626, #333550 and #336178 returned no discussion entries in this check. No new substantive unanswered human request was identified among these five priority PRs, and no external response, duplicate submission or unsafe merge was sent.
