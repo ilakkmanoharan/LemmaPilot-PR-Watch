@@ -1,0 +1,16 @@
+{
+  "schema": "lemmapilot.repository-operations.v1",
+  "repository": "ilakkmanoharan/LemmaPilot-PR-Watch",
+  "visibility": "public",
+  "role": "tracker",
+  "official_submission_writer": "LemmaPilot PR Watch Police Automation",
+  "discovery_worker": "LemmaPilot Expressway",
+  "reconciler": "Verified Proof Delivery Reconciliation",
+  "publication_worker": "Research Publication Pipeline",
+  "paid_overage_usd": 0,
+  "private_release_default": "deny",
+  "backup_mode": "versioned-source-snapshots",
+  "lean_verification": "not-applicable-no-mathematical-source",
+  "upstream_delivery": "central-tracker",
+  "new_scheduled_actions": false
+}
