@@ -1,0 +1,1049 @@
+{
+  "schema": "lemmapilot.coverage-routing.v1",
+  "snapshot_date": "2026-12-30",
+  "scope": {
+    "core_repositories": 38,
+    "public": 17,
+    "private": 21,
+    "private_mapping": "authorized private source-of-record only"
+  },
+  "repositories": [
+    {
+      "id": "ecosystem-1",
+      "group": "ecosystem",
+      "visibility": "private",
+      "role": "control"
+    },
+    {
+      "id": "ecosystem-2",
+      "group": "ecosystem",
+      "visibility": "private",
+      "role": "backup"
+    },
+    {
+      "id": "ecosystem-3",
+      "group": "ecosystem",
+      "visibility": "public",
+      "role": "evidence",
+      "repository": "ilakkmanoharan/LemmaPilot-evidence",
+      "branch": "main"
+    },
+    {
+      "id": "ecosystem-4",
+      "group": "ecosystem",
+      "visibility": "public",
+      "role": "watch",
+      "repository": "ilakkmanoharan/LemmaPilot-PR-Watch",
+      "branch": "main"
+    },
+    {
+      "id": "ecosystem-5",
+      "group": "ecosystem",
+      "visibility": "private",
+      "role": "backup"
+    },
+    {
+      "id": "ecosystem-6",
+      "group": "ecosystem",
+      "visibility": "public",
+      "role": "archive",
+      "repository": "ilakkmanoharan/lemmalib",
+      "branch": "main"
+    },
+    {
+      "id": "ecosystem-7",
+      "group": "ecosystem",
+      "visibility": "private",
+      "role": "backup"
+    },
+    {
+      "id": "ecosystem-8",
+      "group": "ecosystem",
+      "visibility": "public",
+      "role": "archive",
+      "repository": "ilakkmanoharan/ilak-conjectures",
+      "branch": "main"
+    },
+    {
+      "id": "ecosystem-9",
+      "group": "ecosystem",
+      "visibility": "private",
+      "role": "backup"
+    },
+    {
+      "id": "collatz-1",
+      "group": "collatz",
+      "visibility": "private",
+      "role": "topic"
+    },
+    {
+      "id": "collatz-2",
+      "group": "collatz",
+      "visibility": "public",
+      "role": "topic",
+      "repository": "ilakkmanoharan/collatz-finite-odd-window",
+      "branch": "main"
+    },
+    {
+      "id": "yang_mills-1",
+      "group": "yang_mills",
+      "visibility": "public",
+      "role": "topic",
+      "repository": "ilakkmanoharan/YangMillsResearch",
+      "branch": "main"
+    },
+    {
+      "id": "yang_mills-2",
+      "group": "yang_mills",
+      "visibility": "public",
+      "role": "topic",
+      "repository": "ilakkmanoharan/YangMillsMassGapLab",
+      "branch": "main"
+    },
+    {
+      "id": "yang_mills-3",
+      "group": "yang_mills",
+      "visibility": "private",
+      "role": "backup"
+    },
+    {
+      "id": "spacetime-1",
+      "group": "spacetime",
+      "visibility": "private",
+      "role": "topic"
+    },
+    {
+      "id": "spacetime-2",
+      "group": "spacetime",
+      "visibility": "public",
+      "role": "topic",
+      "repository": "ilakkmanoharan/ComputationalSpacetimeResearch",
+      "branch": "main"
+    },
+    {
+      "id": "spacetime-3",
+      "group": "spacetime",
+      "visibility": "private",
+      "role": "backup"
+    },
+    {
+      "id": "quantum-1",
+      "group": "quantum",
+      "visibility": "private",
+      "role": "topic"
+    },
+    {
+      "id": "quantum-2",
+      "group": "quantum",
+      "visibility": "private",
+      "role": "backup"
+    },
+    {
+      "id": "quantum-3",
+      "group": "quantum",
+      "visibility": "public",
+      "role": "topic",
+      "repository": "ilakkmanoharan/UniversalProbabilisticStateAssignmentModel",
+      "branch": "main"
+    },
+    {
+      "id": "quantum-4",
+      "group": "quantum",
+      "visibility": "private",
+      "role": "backup"
+    },
+    {
+      "id": "universe-1",
+      "group": "universe",
+      "visibility": "private",
+      "role": "topic"
+    },
+    {
+      "id": "universe-2",
+      "group": "universe",
+      "visibility": "public",
+      "role": "topic",
+      "repository": "ilakkmanoharan/the-world-as-a-vector-database",
+      "branch": "main"
+    },
+    {
+      "id": "benchmarks-1",
+      "group": "benchmarks",
+      "visibility": "private",
+      "role": "benchmark"
+    },
+    {
+      "id": "benchmarks-2",
+      "group": "benchmarks",
+      "visibility": "private",
+      "role": "restricted"
+    },
+    {
+      "id": "benchmarks-3",
+      "group": "benchmarks",
+      "visibility": "private",
+      "role": "benchmark"
+    },
+    {
+      "id": "benchmarks-4",
+      "group": "benchmarks",
+      "visibility": "private",
+      "role": "restricted"
+    },
+    {
+      "id": "benchmarks-5",
+      "group": "benchmarks",
+      "visibility": "private",
+      "role": "benchmark"
+    },
+    {
+      "id": "benchmarks-6",
+      "group": "benchmarks",
+      "visibility": "private",
+      "role": "restricted"
+    },
+    {
+      "id": "benchmarks-7",
+      "group": "benchmarks",
+      "visibility": "private",
+      "role": "benchmark"
+    },
+    {
+      "id": "benchmarks-8",
+      "group": "benchmarks",
+      "visibility": "private",
+      "role": "restricted"
+    },
+    {
+      "id": "formalization-1",
+      "group": "formalization",
+      "visibility": "public",
+      "role": "fork",
+      "repository": "ilakkmanoharan/open-math-agents",
+      "branch": "main",
+      "upstream": "lefttosolve2/open-math-agents"
+    },
+    {
+      "id": "formalization-2",
+      "group": "formalization",
+      "visibility": "public",
+      "role": "fork",
+      "repository": "ilakkmanoharan/formal-conjectures",
+      "branch": "main",
+      "upstream": "google-deepmind/formal-conjectures"
+    },
+    {
+      "id": "formalization-3",
+      "group": "formalization",
+      "visibility": "public",
+      "role": "fork",
+      "repository": "ilakkmanoharan/formal-papers-2026",
+      "branch": "main",
+      "upstream": "google-deepmind/formal-papers-2026"
+    },
+    {
+      "id": "formalization-4",
+      "group": "formalization",
+      "visibility": "public",
+      "role": "fork",
+      "repository": "ilakkmanoharan/mathlib4",
+      "branch": "master",
+      "upstream": "leanprover-community/mathlib4"
+    },
+    {
+      "id": "formalization-5",
+      "group": "formalization",
+      "visibility": "public",
+      "role": "fork",
+      "repository": "ilakkmanoharan/cslib-frontier",
+      "branch": "main",
+      "upstream": "cslib-community/cslib-frontier"
+    },
+    {
+      "id": "formalization-6",
+      "group": "formalization",
+      "visibility": "public",
+      "role": "fork",
+      "repository": "ilakkmanoharan/ccchallenge",
+      "branch": "main",
+      "upstream": "ccchallenge-org/ccchallenge"
+    },
+    {
+      "id": "formalization-7",
+      "group": "formalization",
+      "visibility": "public",
+      "role": "fork",
+      "repository": "ilakkmanoharan/TauCetiRoadmap",
+      "branch": "main",
+      "upstream": "TauCetiProject/TauCetiRoadmap"
+    }
+  ],
+  "venues": [
+    {
+      "id": "scilayer",
+      "name": "SciLayer",
+      "kind": "preprint"
+    },
+    {
+      "id": "alphaxiv",
+      "name": "alphaXiv",
+      "kind": "preprint",
+      "policy": "AI Track where required; verify current instructions"
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv",
+      "kind": "preprint",
+      "policy": "confirm endorsement, category, AI and moderation rules"
+    },
+    {
+      "id": "hal",
+      "name": "HAL Open Science",
+      "kind": "preprint"
+    },
+    {
+      "id": "techrxiv",
+      "name": "TechRxiv",
+      "kind": "preprint"
+    },
+    {
+      "id": "preprints",
+      "name": "Preprints.org",
+      "kind": "preprint"
+    },
+    {
+      "id": "zenodo",
+      "name": "Zenodo",
+      "kind": "archive",
+      "policy": "canonical versioned DOI; no duplicate deposit"
+    },
+    {
+      "id": "figshare",
+      "name": "Figshare",
+      "kind": "archive",
+      "policy": "supplementary data/artifact; reuse canonical DOI where possible"
+    },
+    {
+      "id": "lefttosolve",
+      "name": "LeftToSolve",
+      "kind": "formal",
+      "fork_slot": "formalization-1",
+      "official_repository": "lefttosolve2/open-math-agents"
+    },
+    {
+      "id": "formal-conjectures",
+      "name": "Google DeepMind Formal Conjectures",
+      "kind": "formal",
+      "fork_slot": "formalization-2",
+      "official_repository": "google-deepmind/formal-conjectures"
+    },
+    {
+      "id": "formal-papers",
+      "name": "Google DeepMind Formal Papers 2026",
+      "kind": "formal",
+      "fork_slot": "formalization-3",
+      "official_repository": "google-deepmind/formal-papers-2026"
+    },
+    {
+      "id": "mathlib",
+      "name": "Mathlib4",
+      "kind": "formal",
+      "fork_slot": "formalization-4",
+      "official_repository": "leanprover-community/mathlib4"
+    },
+    {
+      "id": "cslib",
+      "name": "CSLib Frontier",
+      "kind": "formal",
+      "fork_slot": "formalization-5",
+      "official_repository": "cslib-community/cslib-frontier"
+    },
+    {
+      "id": "tau-ceti",
+      "name": "Tau Ceti / Tau Ceti Roadmap",
+      "kind": "formal",
+      "fork_slot": "formalization-7",
+      "official_repository": "TauCetiProject/TauCetiRoadmap"
+    },
+    {
+      "id": "ccchallenge",
+      "name": "Collatz Conjecture Challenge",
+      "kind": "formal",
+      "fork_slot": "formalization-6",
+      "official_repository": "ccchallenge-org/ccchallenge"
+    },
+    {
+      "id": "oeis",
+      "name": "OEIS",
+      "kind": "formal"
+    },
+    {
+      "id": "orcid",
+      "name": "ORCID",
+      "kind": "index"
+    },
+    {
+      "id": "scholar",
+      "name": "Google Scholar",
+      "kind": "index"
+    },
+    {
+      "id": "semantic-scholar",
+      "name": "Semantic Scholar",
+      "kind": "index"
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex",
+      "kind": "index"
+    },
+    {
+      "id": "researchgate",
+      "name": "ResearchGate",
+      "kind": "index"
+    },
+    {
+      "id": "datacite",
+      "name": "DataCite Commons",
+      "kind": "index"
+    },
+    {
+      "id": "inspire",
+      "name": "INSPIRE HEP",
+      "kind": "index"
+    },
+    {
+      "id": "dblp",
+      "name": "DBLP",
+      "kind": "index"
+    },
+    {
+      "id": "zbmath",
+      "name": "zbMATH Open",
+      "kind": "index"
+    },
+    {
+      "id": "integers",
+      "name": "INTEGERS",
+      "kind": "journal",
+      "policy": "verify current human-authorship and AI disclosure rules"
+    },
+    {
+      "id": "jis",
+      "name": "Journal of Integer Sequences",
+      "kind": "journal"
+    },
+    {
+      "id": "experimental",
+      "name": "Experimental Mathematics",
+      "kind": "journal"
+    },
+    {
+      "id": "complexity",
+      "name": "computational complexity",
+      "kind": "journal"
+    },
+    {
+      "id": "tcs",
+      "name": "Theoretical Computer Science",
+      "kind": "journal"
+    },
+    {
+      "id": "lmcs",
+      "name": "Logical Methods in Computer Science",
+      "kind": "journal"
+    },
+    {
+      "id": "jar",
+      "name": "Journal of Automated Reasoning",
+      "kind": "journal"
+    },
+    {
+      "id": "jmp",
+      "name": "Journal of Mathematical Physics",
+      "kind": "journal"
+    },
+    {
+      "id": "cmp",
+      "name": "Communications in Mathematical Physics",
+      "kind": "journal"
+    },
+    {
+      "id": "ahp",
+      "name": "Annales Henri Poincar\u00e9",
+      "kind": "journal"
+    },
+    {
+      "id": "cqg",
+      "name": "Classical and Quantum Gravity",
+      "kind": "journal"
+    },
+    {
+      "id": "prd",
+      "name": "Physical Review D",
+      "kind": "journal"
+    },
+    {
+      "id": "quantum",
+      "name": "Quantum",
+      "kind": "journal",
+      "policy": "verify current quant-ph preprint requirement"
+    },
+    {
+      "id": "fop",
+      "name": "Foundations of Physics",
+      "kind": "journal"
+    },
+    {
+      "id": "scipost",
+      "name": "SciPost Physics",
+      "kind": "journal"
+    },
+    {
+      "id": "tmlr",
+      "name": "Transactions on Machine Learning Research",
+      "kind": "journal"
+    },
+    {
+      "id": "joss",
+      "name": "Journal of Open Source Software",
+      "kind": "journal",
+      "policy": "mature public software only; verify eligibility"
+    },
+    {
+      "id": "itp",
+      "name": "Interactive Theorem Proving 2027",
+      "kind": "conference",
+      "policy": "verify CFP and deadlines; historical candidate only: abstract 2027-02-08, paper 2027-02-15 AoE"
+    },
+    {
+      "id": "cpp",
+      "name": "Certified Programs and Proofs",
+      "kind": "conference"
+    },
+    {
+      "id": "cav",
+      "name": "Computer Aided Verification",
+      "kind": "conference"
+    },
+    {
+      "id": "cade",
+      "name": "International Conference on Automated Deduction",
+      "kind": "conference"
+    },
+    {
+      "id": "lics",
+      "name": "Logic in Computer Science",
+      "kind": "conference"
+    },
+    {
+      "id": "neurips",
+      "name": "NeurIPS",
+      "kind": "conference"
+    },
+    {
+      "id": "icml",
+      "name": "ICML",
+      "kind": "conference"
+    },
+    {
+      "id": "iclr",
+      "name": "ICLR",
+      "kind": "conference"
+    }
+  ],
+  "topics": {
+    "yang_mills": {
+      "repositories": [
+        "ecosystem-1",
+        "ecosystem-2",
+        "ecosystem-3",
+        "ecosystem-4",
+        "ecosystem-5",
+        "ecosystem-6",
+        "ecosystem-7",
+        "ecosystem-8",
+        "ecosystem-9",
+        "yang_mills-1",
+        "yang_mills-2",
+        "yang_mills-3",
+        "formalization-1",
+        "formalization-2",
+        "formalization-3",
+        "formalization-4",
+        "formalization-7",
+        "formalization-5"
+      ],
+      "venues": [
+        "scilayer",
+        "alphaxiv",
+        "zenodo",
+        "arxiv",
+        "hal",
+        "figshare",
+        "preprints",
+        "lefttosolve",
+        "formal-conjectures",
+        "formal-papers",
+        "mathlib",
+        "tau-ceti",
+        "cslib",
+        "orcid",
+        "scholar",
+        "semantic-scholar",
+        "openalex",
+        "researchgate",
+        "datacite",
+        "zbmath",
+        "inspire",
+        "jmp",
+        "cmp",
+        "ahp",
+        "scipost"
+      ],
+      "arxiv_categories": [
+        "math-ph",
+        "hep-th"
+      ]
+    },
+    "collatz": {
+      "repositories": [
+        "ecosystem-1",
+        "ecosystem-2",
+        "ecosystem-3",
+        "ecosystem-4",
+        "ecosystem-5",
+        "ecosystem-6",
+        "ecosystem-7",
+        "ecosystem-8",
+        "ecosystem-9",
+        "collatz-1",
+        "collatz-2",
+        "formalization-6",
+        "formalization-1",
+        "formalization-2",
+        "formalization-3",
+        "formalization-4",
+        "formalization-7",
+        "formalization-5"
+      ],
+      "venues": [
+        "scilayer",
+        "alphaxiv",
+        "zenodo",
+        "arxiv",
+        "hal",
+        "figshare",
+        "preprints",
+        "ccchallenge",
+        "oeis",
+        "lefttosolve",
+        "formal-conjectures",
+        "formal-papers",
+        "mathlib",
+        "tau-ceti",
+        "cslib",
+        "orcid",
+        "scholar",
+        "semantic-scholar",
+        "openalex",
+        "researchgate",
+        "datacite",
+        "zbmath",
+        "integers",
+        "jis",
+        "experimental"
+      ],
+      "arxiv_categories": [
+        "math.NT",
+        "math.DS"
+      ]
+    },
+    "spacetime": {
+      "repositories": [
+        "ecosystem-1",
+        "ecosystem-2",
+        "ecosystem-3",
+        "ecosystem-4",
+        "ecosystem-5",
+        "ecosystem-6",
+        "ecosystem-7",
+        "ecosystem-8",
+        "ecosystem-9",
+        "spacetime-1",
+        "spacetime-2",
+        "spacetime-3",
+        "formalization-1",
+        "formalization-2",
+        "formalization-3",
+        "formalization-4",
+        "formalization-7"
+      ],
+      "venues": [
+        "scilayer",
+        "alphaxiv",
+        "zenodo",
+        "arxiv",
+        "hal",
+        "figshare",
+        "preprints",
+        "lefttosolve",
+        "formal-conjectures",
+        "formal-papers",
+        "mathlib",
+        "tau-ceti",
+        "orcid",
+        "scholar",
+        "semantic-scholar",
+        "openalex",
+        "researchgate",
+        "datacite",
+        "zbmath",
+        "inspire",
+        "cqg",
+        "prd",
+        "jmp",
+        "cmp",
+        "ahp",
+        "scipost"
+      ],
+      "arxiv_categories": [
+        "gr-qc",
+        "math-ph"
+      ]
+    },
+    "quantum": {
+      "repositories": [
+        "ecosystem-1",
+        "ecosystem-2",
+        "ecosystem-3",
+        "ecosystem-4",
+        "ecosystem-5",
+        "ecosystem-6",
+        "ecosystem-7",
+        "ecosystem-8",
+        "ecosystem-9",
+        "quantum-1",
+        "quantum-2",
+        "quantum-3",
+        "quantum-4",
+        "formalization-1",
+        "formalization-2",
+        "formalization-3",
+        "formalization-4",
+        "formalization-7"
+      ],
+      "venues": [
+        "scilayer",
+        "alphaxiv",
+        "zenodo",
+        "arxiv",
+        "hal",
+        "figshare",
+        "preprints",
+        "lefttosolve",
+        "formal-conjectures",
+        "formal-papers",
+        "mathlib",
+        "tau-ceti",
+        "orcid",
+        "scholar",
+        "semantic-scholar",
+        "openalex",
+        "researchgate",
+        "datacite",
+        "zbmath",
+        "inspire",
+        "quantum",
+        "fop",
+        "prd",
+        "jmp",
+        "ahp",
+        "scipost"
+      ],
+      "arxiv_categories": [
+        "quant-ph"
+      ]
+    },
+    "universe": {
+      "repositories": [
+        "ecosystem-1",
+        "ecosystem-2",
+        "ecosystem-3",
+        "ecosystem-4",
+        "ecosystem-5",
+        "ecosystem-6",
+        "ecosystem-7",
+        "ecosystem-8",
+        "ecosystem-9",
+        "universe-1",
+        "universe-2",
+        "formalization-1",
+        "formalization-2",
+        "formalization-3",
+        "formalization-4",
+        "formalization-7"
+      ],
+      "venues": [
+        "scilayer",
+        "alphaxiv",
+        "zenodo",
+        "arxiv",
+        "hal",
+        "figshare",
+        "preprints",
+        "lefttosolve",
+        "formal-conjectures",
+        "formal-papers",
+        "mathlib",
+        "tau-ceti",
+        "orcid",
+        "scholar",
+        "semantic-scholar",
+        "openalex",
+        "researchgate",
+        "datacite",
+        "zbmath",
+        "inspire",
+        "fop",
+        "jmp",
+        "cqg"
+      ],
+      "arxiv_categories": [
+        "math-ph",
+        "gr-qc",
+        "quant-ph"
+      ]
+    },
+    "sat_complexity": {
+      "repositories": [
+        "ecosystem-1",
+        "ecosystem-2",
+        "ecosystem-3",
+        "ecosystem-4",
+        "ecosystem-5",
+        "ecosystem-6",
+        "ecosystem-7",
+        "ecosystem-8",
+        "ecosystem-9",
+        "formalization-5",
+        "formalization-4",
+        "formalization-2",
+        "formalization-3",
+        "formalization-1",
+        "formalization-7"
+      ],
+      "venues": [
+        "scilayer",
+        "alphaxiv",
+        "zenodo",
+        "techrxiv",
+        "arxiv",
+        "hal",
+        "figshare",
+        "preprints",
+        "cslib",
+        "mathlib",
+        "formal-conjectures",
+        "formal-papers",
+        "lefttosolve",
+        "tau-ceti",
+        "orcid",
+        "scholar",
+        "semantic-scholar",
+        "openalex",
+        "researchgate",
+        "datacite",
+        "zbmath",
+        "dblp",
+        "complexity",
+        "tcs",
+        "lmcs",
+        "jar",
+        "lics",
+        "cade"
+      ],
+      "arxiv_categories": [
+        "cs.CC",
+        "cs.LO"
+      ]
+    },
+    "formalization": {
+      "repositories": [
+        "ecosystem-1",
+        "ecosystem-2",
+        "ecosystem-3",
+        "ecosystem-4",
+        "ecosystem-5",
+        "ecosystem-6",
+        "ecosystem-7",
+        "ecosystem-8",
+        "ecosystem-9",
+        "formalization-2",
+        "formalization-3",
+        "formalization-4",
+        "formalization-5",
+        "formalization-1",
+        "formalization-7"
+      ],
+      "venues": [
+        "scilayer",
+        "alphaxiv",
+        "zenodo",
+        "techrxiv",
+        "arxiv",
+        "hal",
+        "figshare",
+        "preprints",
+        "formal-conjectures",
+        "formal-papers",
+        "mathlib",
+        "cslib",
+        "lefttosolve",
+        "tau-ceti",
+        "orcid",
+        "scholar",
+        "semantic-scholar",
+        "openalex",
+        "researchgate",
+        "datacite",
+        "zbmath",
+        "dblp",
+        "itp",
+        "cpp",
+        "cav",
+        "cade",
+        "lics",
+        "jar",
+        "lmcs"
+      ],
+      "arxiv_categories": [
+        "cs.LO"
+      ]
+    },
+    "benchmarks": {
+      "repositories": [
+        "ecosystem-1",
+        "ecosystem-2",
+        "ecosystem-3",
+        "ecosystem-4",
+        "ecosystem-5",
+        "ecosystem-6",
+        "ecosystem-7",
+        "ecosystem-8",
+        "ecosystem-9",
+        "benchmarks-1",
+        "benchmarks-2",
+        "benchmarks-3",
+        "benchmarks-4",
+        "benchmarks-5",
+        "benchmarks-6",
+        "benchmarks-7",
+        "benchmarks-8",
+        "formalization-4",
+        "formalization-5",
+        "formalization-2",
+        "formalization-3",
+        "formalization-7"
+      ],
+      "venues": [
+        "scilayer",
+        "alphaxiv",
+        "zenodo",
+        "techrxiv",
+        "arxiv",
+        "hal",
+        "figshare",
+        "preprints",
+        "mathlib",
+        "cslib",
+        "formal-conjectures",
+        "formal-papers",
+        "tau-ceti",
+        "orcid",
+        "scholar",
+        "semantic-scholar",
+        "openalex",
+        "researchgate",
+        "datacite",
+        "zbmath",
+        "dblp",
+        "itp",
+        "cpp",
+        "cav",
+        "cade",
+        "lics",
+        "neurips",
+        "icml",
+        "iclr",
+        "tmlr",
+        "joss"
+      ],
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.LO"
+      ]
+    },
+    "lemmapilot": {
+      "repositories": [
+        "ecosystem-1",
+        "ecosystem-2",
+        "ecosystem-3",
+        "ecosystem-4",
+        "ecosystem-5",
+        "ecosystem-6",
+        "ecosystem-7",
+        "ecosystem-8",
+        "ecosystem-9",
+        "formalization-4",
+        "formalization-5",
+        "formalization-2",
+        "formalization-3",
+        "formalization-7",
+        "formalization-1"
+      ],
+      "venues": [
+        "scilayer",
+        "alphaxiv",
+        "zenodo",
+        "techrxiv",
+        "arxiv",
+        "hal",
+        "figshare",
+        "preprints",
+        "mathlib",
+        "cslib",
+        "formal-conjectures",
+        "formal-papers",
+        "tau-ceti",
+        "lefttosolve",
+        "orcid",
+        "scholar",
+        "semantic-scholar",
+        "openalex",
+        "researchgate",
+        "datacite",
+        "zbmath",
+        "dblp",
+        "itp",
+        "cpp",
+        "cav",
+        "cade",
+        "lics",
+        "neurips",
+        "icml",
+        "iclr",
+        "tmlr",
+        "joss",
+        "jar"
+      ],
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.LO"
+      ]
+    }
+  },
+  "priority_policy": "Repository order: canonical ecosystem, topic source/backup, relevant personal forks. Evaluate eligible exact official submissions immediately, irrespective of archive order. Venue order: primary archives, topic formal registries, indexing, selective peer-reviewed candidates; never competing exclusive submissions.",
+  "default": "evaluate, not submitted",
+  "private_policy": "Opaque private slots only; only redacted aggregate status in the public register. No holdout ingestion/release."
+}

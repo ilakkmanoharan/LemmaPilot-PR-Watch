@@ -22,3 +22,7 @@ Refresh statuses across each venue, identify owner action requirements, keep exa
 
 ## Expanded two-level publication routing (Dec 29, 2026)
 See [complete venue routing registry](research/workflow/VENUE_ROUTING.md) and [component/parent batch protocol](research/workflow/BATCH_PROTOCOL.md). These are eligibility candidates, not confirmed receipts. Maintain separate per-component and parent paper/PR keys, official receipts and status; preserve historical counts and links.
+
+
+## Concept-specific candidate routing (Dec 30, 2026)
+See [50 venue candidates and topic priorities](research/workflow/coverage/routing.json) and [coverage contract](research/workflow/coverage/README.md). Candidate routing and historical records are distinct from actual venue-specific read-back receipts. The initial regression baseline reads the current register without converting historical index links to published or accepted claims.

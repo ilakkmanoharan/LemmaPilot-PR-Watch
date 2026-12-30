@@ -1,0 +1,19 @@
+{
+  "pr_rows": 846,
+  "unique_pr_keys": 846,
+  "duplicate_pr_rows": 0,
+  "venue_rows": 249,
+  "unique_venue_keys": 249,
+  "duplicate_venue_rows": 0,
+  "venue_counts": {
+    "Google Scholar": 2,
+    "SciLayer": 112,
+    "Zenodo": 98,
+    "alphaXiv": 37
+  },
+  "status": "historical_index_only",
+  "repositories": 38,
+  "venue_candidates": 50,
+  "topic_routes": 9,
+  "live_coverage": "not_verified"
+}
