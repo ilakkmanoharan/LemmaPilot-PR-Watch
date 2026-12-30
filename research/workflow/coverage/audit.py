@@ -43,6 +43,24 @@ def https(value):
     u = urlsplit(value)
     return u.scheme == "https" and bool(u.hostname) and not u.username and not u.password
 
+def repository_receipt_matches(receipt, repository, needs_pr):
+    """Bind the observed public URL to the configured repo and exact record."""
+    value = receipt.get("url", "")
+    if not isinstance(value, str) or any(c.isspace() or ord(c) < 32 for c in value):
+        return False
+    try:
+        u = urlsplit(value)
+    except ValueError:
+        return False
+    if u.scheme != "https" or u.netloc.lower() != "github.com" or u.query or u.fragment:
+        return False
+    prefix = "/" + repository.lower()
+    number = receipt.get("pr_number")
+    if needs_pr or number is not None:
+        return type(number) is int and number > 0 and u.path.lower() == prefix + "/pull/" + str(number)
+    sha = receipt.get("commit_sha", "")
+    return isinstance(sha, str) and bool(SHA.fullmatch(sha)) and u.path.lower() == prefix + "/commit/" + sha.lower()
+
 def timestamp(value):
     try:
         parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
@@ -220,7 +238,7 @@ def audit(packet, cfg, repos, venues, registers=None):
     expected=set()
     for uid,unit in units.items():
         dois=set()
-        active_exclusive=[]
+        active_peer=[]
         require(unit.get("topic") in cfg["topics"] and HEX.fullmatch(unit.get("artifact_sha256","")), f"invalid unit: {uid}")
         require(unit.get("kind") in {"lemma","reduction","hypothesis","proof"}, f"invalid unit kind: {uid}")
         require(unit.get("classification")=="public-safe", "private unit in public audit")
@@ -261,8 +279,11 @@ def audit(packet, cfg, repos, venues, registers=None):
                 role=repos[target]["role"]
                 if not SHA.fullmatch(receipt.get("commit_sha","")):
                     gap("missing_commit_readback",label)
-                if role in {"topic","archive","fork","control","benchmark"}:
-                    if not (receipt.get("draft") is False and isinstance(receipt.get("pr_number"),int) and receipt["pr_number"]>0 and SHA.fullmatch(receipt.get("head_sha","")) and receipt.get("pr_state") in {"open","merged","closed_unmerged"}):
+                needs_pr = role in {"topic","archive","fork","control","benchmark"}
+                if not repository_receipt_matches(receipt, repos[target]["repository"], needs_pr):
+                    gap("repository_destination_mismatch",label)
+                if needs_pr:
+                    if not (receipt.get("draft") is False and type(receipt.get("pr_number")) is int and receipt["pr_number"]>0 and SHA.fullmatch(receipt.get("head_sha","")) and receipt.get("pr_state") in {"open","merged","closed_unmerged"}):
                         gap("non_draft_pr_unconfirmed",label)
                     if receipt.get("pr_state")=="closed_unmerged":
                         gap("closed_without_merge",label)
@@ -271,8 +292,8 @@ def audit(packet, cfg, repos, venues, registers=None):
                 doi=receipt.get("canonical_doi")
                 if substantive(doi):
                     dois.add(doi.lower().removeprefix("https://doi.org/").removeprefix("doi:").strip())
-                if v["kind"] in {"journal","conference"} and receipt.get("exclusive") is True and receipt.get("status") in {"submitted","under_review","accepted"}:
-                    active_exclusive.append(target)
+                if v["kind"] in {"journal","conference"} and receipt.get("status") in {"submitted","under_review","accepted"}:
+                    active_peer.append((target, receipt.get("exclusive")))
                 if receipt.get("status") not in VENUE_STATES[v["kind"]] or not substantive(receipt.get("record_id")):
                     gap("invalid_venue_receipt",label)
                 elif receipt["status"] in {"rejected","withdrawn","closed_unmerged","not_indexed"}:
@@ -282,8 +303,11 @@ def audit(packet, cfg, repos, venues, registers=None):
                         gap("fork_not_official",label)
         if len(dois)>1:
             gap("conflicting_canonical_doi",uid)
-        if len(active_exclusive)>1:
-            gap("competing_exclusive_submissions",uid)
+        if len(active_peer)>1:
+            if any(exclusive is True for _, exclusive in active_peer):
+                gap("competing_exclusive_submissions",uid)
+            elif any(exclusive is not False for _, exclusive in active_peer):
+                gap("exclusivity_policy_unconfirmed",uid)
     # Every applicable active repository has one integration PR with exact
     # distinct component PRs. An independently observed ancestry readback is
     # required; sharing one PR number between units is not stacked review.
