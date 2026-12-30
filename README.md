@@ -60,3 +60,13 @@ The implementation extends the existing single official-submission worker, indep
 - [Append-only observation history](police/runtime/events-2026-12-29.jsonl)
 
 The latest discovered inventory is 1,271 authored PRs (768 public, 503 private) plus 244 indexed venue links. Historical baseline above remains intact. The audited records are not a certification of full eligibility or all historical proof deliveries. Current live worker uses authenticated tools; this local policy engine does not perform network submissions or merges.
+
+
+## Objective and ecosystem coverage regressions (Dec 30, 2026)
+- [Coverage implementation and worker contract](research/workflow/coverage/README.md)
+- [Machine-readable topic priorities and candidate destinations](research/workflow/coverage/routing.json)
+- [Historical index baseline](research/workflow/coverage/baseline-2026-12-30.json)
+- [Executable offline regression audit](research/workflow/coverage/audit.py)
+- [Regression tests](research/workflow/coverage/test_audit.py)
+
+This is a read-only gate for the existing hourly worker and independent reconciliation, not a second submission service. The 38 selected core repositories have confirmed metadata; venue candidates and indexed links are not confirmed live research deliverables. Private slots and confidential holdouts remain protected.
