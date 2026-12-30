@@ -1,0 +1,67 @@
+{
+  "id": "W6-D1.R3.H13T-I",
+  "status": "published_preprint",
+  "publication": {
+    "article": "https://sci-layer.vercel.app/articles/ym-w6-d1-r3-h13t-i-neutral-bridge-occupation",
+    "pdf": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-i-neutral-bridge-occupation/Research_Paper.pdf",
+    "verification_addendum": "https://sci-layer.vercel.app/papers/ym-w6-d1-r3-h13t-i-neutral-bridge-occupation/Verification_Addendum_v0.2.pdf",
+    "source_publication_commit": "e04a4c05420f8d481c37ce7e13f6a8780b86a296",
+    "production_deployment": "https://vercel.com/ilakkmanoharans-projects/sci-layer/DZYaSxvVWBByCYLfebwBLttazZcb",
+    "observed_live_article": "PUBLISHED PREPRINT, exact title and author visible",
+    "observed_live_pdf": "3-page PDF rendered, exact SHA readback on original Git blob",
+    "presentation_correction_commit": "4a477ca3fec3088d8f21c14e7c4e0617a220beb9",
+    "peer_review": "not claimed"
+  },
+  "canonical": {
+    "parent": "https://github.com/ilakkmanoharan/YangMillsResearch/pull/124",
+    "head": "0aa3a97148a287ac50a55760cfdff4a9f10a9089",
+    "components": [
+      "https://github.com/ilakkmanoharan/YangMillsResearch/pull/122",
+      "https://github.com/ilakkmanoharan/YangMillsResearch/pull/123",
+      "https://github.com/ilakkmanoharan/YangMillsResearch/pull/125"
+    ]
+  },
+  "lean": {
+    "scope": "Only two scalar supporting declarations; full finite Wilson geometry and integration unformalized; physical continuum task open",
+    "job": "https://github.com/ilakkmanoharan/YangMillsResearch/actions/runs/52702911203/job/163106379051",
+    "declarations": [
+      "WilsonMidpoint.two_edge_good",
+      "WilsonMidpoint.conditional_mixture"
+    ],
+    "source_sha256": "324ab73cb4d17eb93b25c8225eef962c54418436f23763dc55b31625bd472c99"
+  },
+  "publicArchives": [
+    {
+      "repo": "ilakkmanoharan/YangMillsMassGapLab",
+      "pr": "https://github.com/ilakkmanoharan/YangMillsMassGapLab/pull/67",
+      "commit": "1e38cfa8d12508a99ecf8ec1f3d7b35aadea473d",
+      "matched": 21
+    },
+    {
+      "repo": "ilakkmanoharan/lemmalib",
+      "pr": "https://github.com/ilakkmanoharan/lemmalib/pull/120",
+      "commit": "d0d025b1f699d66bc5ddc792882a4f39ab9bb296",
+      "matched": 21
+    },
+    {
+      "repo": "ilakkmanoharan/LemmaPilot-evidence",
+      "pr": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/pull/90",
+      "commit": "45fd12bf46af1f8d8a5562d0bb9846c10298e1e6",
+      "matched": 21
+    },
+    {
+      "repo": "ilakkmanoharan/ilak-conjectures",
+      "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/114",
+      "commit": "7cc52a543846c48a49401f5ce80a69c8ccc49a7d",
+      "matched": 21
+    }
+  ],
+  "official": {
+    "LeftToSolve": "no exact target/assignment",
+    "Mathlib": "elementary helper not a distinct novel library contribution",
+    "JMP": "not submitted; manuscript maturity and genuine author accountability",
+    "Zenodo": "no deposit receipt; eligibility/author-conducted research and review",
+    "alphaXiv": "no submission receipt; actual eligibility/attestation",
+    "ORCID_Scholar": "no new indexing or profile modification verified"
+  }
+}
