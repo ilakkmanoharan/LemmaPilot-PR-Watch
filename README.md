@@ -70,3 +70,12 @@ The latest discovered inventory is 1,271 authored PRs (768 public, 503 private) 
 - [Regression tests](research/workflow/coverage/test_audit.py)
 
 This is a read-only gate for the existing hourly worker and independent reconciliation, not a second submission service. The 38 selected core repositories have confirmed metadata; venue candidates and indexed links are not confirmed live research deliverables. Private slots and confidential holdouts remain protected.
+
+
+## LemmaPilot Outreach Quest
+- [Game rules and points](game/README.md)
+- [Runtime and event contract](game/RUNTIME.md)
+- [Deterministic scoring and eligible frontier planner](game/engine.py)
+- [Regression tests](game/test_engine.py)
+
+Reward meaningful papers and PRs, compliant venue adaptation, new verified external receipts and publication/acceptance/merge. Existing historical receipts are zero-point baselines; the initial game has zero earned points. The engine is offline, with actual submissions handled by the existing authorized worker. No new sender, fees, or fake paper/PR volume.
