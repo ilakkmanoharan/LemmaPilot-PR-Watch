@@ -85,10 +85,59 @@ class CoverageTests(unittest.TestCase):
             if target in {"ecosystem-1","ecosystem-2","ecosystem-5"}:
                 d.update(decision="eligible",private_readback_confirmed=True)
             elif target=="ecosystem-4":
-                d.update(decision="eligible",receipt=self.receipt(commit_sha="b"*40))
+                d.update(decision="eligible",receipt=self.receipt(commit_sha="b"*40,url="https://github.com/ilakkmanoharan/LemmaPilot-PR-Watch/commit/"+"b"*40))
             p["deliveries"].append(d)
         out=audit(p,self.cfg,self.repos,self.venues)
         self.assertEqual(out["status"],"observed_coverage_complete")
+    def test_competing_submissions_if_either_venue_exclusive(self):
+        for a,b in ((True,False),(False,True),(True,True)):
+            with self.subTest(jmp=a,cmp=b):
+                p=self.case("jmp",self.receipt(status="under_review",record_id="j",exclusive=a))
+                p["deliveries"].append({"unit_id":self.lid,"target":"cmp","decision":"eligible",
+                    "receipt":self.receipt(status="submitted",record_id="c",exclusive=b)})
+                self.assertIn("competing_exclusive_submissions",self.codes(p))
+    def test_nonexclusive_or_inactive_submissions_not_conflicts(self):
+        for a,b,status in ((False,False,"submitted"),(True,False,"withdrawn")):
+            with self.subTest(a=a,b=b,status=status):
+                p=self.case("jmp",self.receipt(status="under_review",record_id="j",exclusive=a))
+                p["deliveries"].append({"unit_id":self.lid,"target":"cmp","decision":"eligible",
+                    "receipt":self.receipt(status=status,record_id="c",exclusive=b)})
+                self.assertNotIn("competing_exclusive_submissions",self.codes(p))
+    def test_unknown_exclusivity_cannot_clear_parallel_active_reviews(self):
+        p=self.case("jmp",self.receipt(status="under_review",record_id="j",exclusive=False))
+        p["deliveries"].append({"unit_id":self.lid,"target":"cmp","decision":"eligible",
+            "receipt":self.receipt(status="submitted",record_id="c")})
+        self.assertIn("exclusivity_policy_unconfirmed",self.codes(p))
+    def test_public_pr_receipt_destination_and_number(self):
+        good="https://github.com/ilakkmanoharan/YangMillsResearch/pull/123"
+        cases=[
+            ("https://github.com/ilakkmanoharan/collatz-finite-odd-window/pull/123",123),
+            ("https://github.com/ilakkmanoharan/YangMillsResearch/pull/124",123),
+            ("https://github.com.evil.invalid/ilakkmanoharan/YangMillsResearch/pull/123",123),
+            ("https://github.com/ilakkmanoharan/YangMillsResearch/issues/123",123),
+            ("https://github.com/ilakkmanoharan/YangMillsResearch/pull/123/files",123),
+            ("https://github.com/ilakkmanoharan/YangMillsResearch/pull/123?x=1",123),
+            ("https://github.com/ilakkmanoharan/YangMillsResearch/pull/123#discussion",123),
+            ("https://github.com:443/ilakkmanoharan/YangMillsResearch/pull/123",123),
+            ("https://github.com/ilakkmanoharan/YangMillsResearch/pull/1",True),
+        ]
+        for url,num in cases:
+            with self.subTest(url=url,num=num):
+                p=self.case("yang_mills-1",self.receipt(url=url,draft=False,pr_number=num,
+                    commit_sha="b"*40,head_sha="c"*40,pr_state="open"))
+                self.assertIn("repository_destination_mismatch",self.codes(p))
+        p=self.case("yang_mills-1",self.receipt(url=good,draft=False,pr_number=123,
+            commit_sha="b"*40,head_sha="c"*40,pr_state="open"))
+        self.assertNotIn("repository_destination_mismatch",self.codes(p))
+    def test_public_commit_only_receipt_binding(self):
+        good="https://github.com/ilakkmanoharan/LemmaPilot-PR-Watch/commit/"+"b"*40
+        for url in (good.replace("LemmaPilot-PR-Watch","YangMillsResearch"),
+                    good[:-40]+"c"*40,good.replace("/commit/","/tree/")):
+            with self.subTest(url=url):
+                p=self.case("ecosystem-4",self.receipt(url=url,commit_sha="b"*40))
+                self.assertIn("repository_destination_mismatch",self.codes(p))
+        self.assertNotIn("repository_destination_mismatch",self.codes(
+            self.case("ecosystem-4",self.receipt(url=good,commit_sha="b"*40))))
     def test_conflicting_doi(self):
         p=self.case("zenodo",self.receipt(status="registered",record_id="z",canonical_doi="10.1/a"))
         p["deliveries"].append({"unit_id":self.lid,"target":"figshare","decision":"eligible","receipt":self.receipt(status="registered",record_id="f",canonical_doi="10.1/b")})
