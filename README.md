@@ -79,3 +79,10 @@ This is a read-only gate for the existing hourly worker and independent reconcil
 - [Regression tests](game/test_engine.py)
 
 Reward meaningful papers and PRs, compliant venue adaptation, new verified external receipts and publication/acceptance/merge. Existing historical receipts are zero-point baselines; the initial game has zero earned points. The engine is offline, with actual submissions handled by the existing authorized worker. No new sender, fees, or fake paper/PR volume.
+
+
+## Mandatory hourly evidence metrics
+- [Metric definitions, evidence gates and execution contract](research/workflow/metrics/README.md)
+- [Deterministic accountant](research/workflow/metrics/metrics.py) and [offline tests](research/workflow/metrics/test_metrics.py)
+
+The existing hourly dispatcher reports cumulative and per-run PR creation, exact Lean declaration/source pairs and scoped hypotheses, published-version receipts, unknown attribution and coverage. Private historical evidence remains private; no standalone worker is introduced.
